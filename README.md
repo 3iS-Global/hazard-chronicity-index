@@ -2,7 +2,7 @@
 
 **Chronicity of El Niño-associated hazards in Ecuador, 2015–2025 / Índice de cronicidad de amenazas asociadas a El Niño en Ecuador (2015–2025)**
 
-Author: Jerson Achicanoy, Information Management and GIS Expert · Prepared by 3iS · © 2026
+Author: Jerson Achicanoy, https://jachicanoy.github.io/, Information Management and GIS Expert · Prepared by 3iS · © 2026
 
 **Interactive dashboard / Tablero interactivo:** https://3is-global.github.io/hazard-chronicity-index/
 

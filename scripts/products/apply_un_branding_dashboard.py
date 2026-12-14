@@ -120,4 +120,4 @@ t=t[:m.start(1)]+json.dumps(d,ensure_ascii=False)+t[m.end(1):]
 t=t.replace('Hotspots (Getis-Ord Gi*)','Hotspots (Getis-Ord Gi*)')
 # Write the restyled dashboard
 open(dst,'w',encoding='utf-8').write(t)
-for pat in ['Jerson','jachicanoy','HCI','HCI','HCI','HCI','HCI','Montserrat','docs/','#063B6D','#ffffff1c']: print(pat,t.count(pat))
+for pat in ['Jerson','HCI','HCI','HCI','HCI','HCI','Montserrat','docs/','#063B6D','#ffffff1c']: print(pat,t.count(pat))
